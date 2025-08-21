@@ -1,0 +1,115 @@
+footer {
+    background-color: #2638c0;
+    color: white;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-top {
+    background-color: #e6f0fa;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .subscribe-section p {
+    margin: 0 0 10px;
+    color: black;
+  }
+
+  .subscribe-section input {
+    padding: 5px;
+    margin-right: 10px;
+  }
+
+  .subscribe-section button {
+    padding: 5px 15px;
+    background-color: #f9e79f;
+    border: none;
+    cursor: pointer;
+  }
+
+  .footer-middle {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .logo-section {
+    width: 20%;
+    height: 100%;
+    text-align: center;
+    margin-right: 30px;
+
+  }
+
+  .logo-section img {
+    width: 70px;
+    margin-bottom: 20px;
+    margin-top: 20%;
+  }
+
+  .logo-section button {
+    padding: 15px 20px ;
+    /* padding-left: ; */
+    border: none;
+    cursor: pointer;
+    background-color: #0046FF;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    border-radius: 23px;
+    font-weight: bold;
+    margin-right: 5%;
+
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  .column h4 {
+    margin-bottom: 10px;
+  }
+
+  .column ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .column ul li {
+    margin-bottom: 5px;
+  }
+
+  .column ul li a {
+    color: white;
+    text-decoration: none;
+  }
+
+  .social-links a {
+    color: white;
+    margin-right: 10px;
+  }
+
+  .renewable {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 20px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+  }
+  .btn{
+    background-color: #003087;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    border-radius: 20px;
+    padding-left: 0;
+  }

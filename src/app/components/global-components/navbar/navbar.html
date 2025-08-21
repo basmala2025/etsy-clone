@@ -1,0 +1,43 @@
+<nav class="navbar">
+  <!-- Left Section: Logo and Categories -->
+  <div class="navbar-left">
+    <a routerLink="/" class="logo">Etsy</a>
+    <button class="categories-btn"><i class="fas fa-shopping-cart"></i>
+Categories</button>
+  </div>
+<i class="fas fa-shopping-cart"></i>
+
+  <!-- Center Section: Search Bar -->
+  <div class="navbar-center">
+    <app-search-bar></app-search-bar>
+  </div>
+
+  <!-- Right Section: Icons and Links -->
+  <div class="navbar-right">
+    <a routerLink="/signin" class="nav-link categories-btn" style="margin-left: -50px;">Sign in</a>
+    <a routerLink="/favorites" class="nav-link">
+      <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+      </svg>
+    </a>
+    <a routerLink="/gifts" class="nav-link">
+      <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    </a>
+    <app-cart-icon></app-cart-icon>
+  </div>
+</nav>
+
+<!-- Bottom Navigation Links -->
+<div class="container">
+  <div class="navbar-bottom">
+  <a href="#" class="bottom-link  categories-btn">Gifts</a>
+  <a href="#" class="bottom-link categories-btn">The Personalization Shop </a>
+  <a href="#" class="bottom-link categories-btn">Home Favorites</a>
+  <a href="#" class="bottom-link categories-btn">Fashion Find </a>
+  <a href="#" class="bottom-link categories-btn">Registry</a>
+</div>
+</div>
+
+<hr>
