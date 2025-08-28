@@ -4,6 +4,7 @@ import { Navbar } from './components/global-components/navbar/navbar';
 import { Footer } from './components/global-components/footer/footer';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { ProductsComponent } from "./components/products/products";
 
 @Component({
   selector: 'app-root',
@@ -13,8 +14,9 @@ import { CommonModule } from '@angular/common';
     Navbar,
     Footer,
     FormsModule,
-    CommonModule
-  ],
+    CommonModule,
+    ProductsComponent
+],
   templateUrl: './app.html'
 })
 export class App {

@@ -20,17 +20,22 @@ export class ProductsComponent implements OnInit {
   private productService = inject(ProductsService);
 
   ngOnInit(): void {
-    this.route.queryParams.subscribe((params) => {
-      console.log('queryParams:', params);
+  this.route.queryParams.subscribe((params) => {
+    console.log('queryParams:', params);
 
-      this.category = params['categoryId'];
+    this.category = params['categoryId'];
 
-      if (this.category) {
-        this.productService.getProductsByCategory(this.category).subscribe((data) => {
-          this.products = data;
+    if (this.category) {
+      this.productService.getProductsBySubCategory(this.category).subscribe({
+        next: (response: any) => {
+          this.products = response.data?.products || response;
           console.log('Products:', this.products);
-        });
-      }
-    });
-  }
+        },
+        error: (error) => {
+          console.error('Error fetching products:', error);
+        }
+      });
+    }
+  });
+}
 }

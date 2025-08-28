@@ -6,13 +6,13 @@ import { Products } from '../../components/products/products.model';
   providedIn: 'root'
 })
 export class ProductsService {
-  private apiUrl = 'http://localhost:3000/api/sub-category';
+  private apiUrl = 'http://localhost:3000/api/sub-category/68aeb736ac0904eb0345e571';
 
   constructor(private http: HttpClient) {}
 
-  getProductsByCategory(categoryId: string): Observable<Products[]> {
-    return this.http.get<Products[]>(`${this.apiUrl}?category=${categoryId}`);
-  }
+getProductsBySubCategory(subCategoryId: string): Observable<Products[]> {
+  return this.http.get<Products[]>(`${this.apiUrl}/${subCategoryId}`);
+}
 
 
 }

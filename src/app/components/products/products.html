@@ -1,14 +1,8 @@
-<h1>Hello</h1>
-@if (products.length > 0) {
-  <div>
-    <h2>Products in Category {{ category}}</h2>
-    @for ( product of products; track product._id) {
-      <div>
-        <app-mproduct-card [product]="product"></app-mproduct-card>
-      </div>
-    }
-  </div>
-}
-@else {
-  <div>No products found in this category.</div>
-}
+<div class="products-container">
+  <h2>Products</h2>
+  @for (product of products; track product) {
+    <app-mproduct-card [product]="product"></app-mproduct-card>
+  } @empty {
+    <p>No products available for this category.</p>
+  }
+</div>
