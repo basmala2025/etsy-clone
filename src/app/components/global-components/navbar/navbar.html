@@ -1,43 +1,35 @@
-<nav class="navbar">
-  <!-- Left Section: Logo and Categories -->
-  <div class="navbar-left">
-    <a routerLink="/" class="logo">Etsy</a>
-    <button class="categories-btn"><i class="fas fa-shopping-cart"></i>
-Categories</button>
-  </div>
-<i class="fas fa-shopping-cart"></i>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Etsy</a>
 
-  <!-- Center Section: Search Bar -->
-  <div class="navbar-center">
-    <app-search-bar></app-search-bar>
-  </div>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for handmade items...">
+                    <button class="search-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </button>
+                </div>
 
-  <!-- Right Section: Icons and Links -->
-  <div class="navbar-right">
-    <a routerLink="/signin" class="nav-link categories-btn" style="margin-left: -50px;">Sign in</a>
-    <a routerLink="/favorites" class="nav-link">
-      <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-      </svg>
-    </a>
-    <a routerLink="/gifts" class="nav-link">
-      <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-      </svg>
-    </a>
-    <app-cart-icon></app-cart-icon>
-  </div>
-</nav>
+                <ul class="nav-links">
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="#sellers">Sellers</a></li>
+                </ul>
 
-<!-- Bottom Navigation Links -->
-<div class="container">
-  <div class="navbar-bottom">
-  <a href="#" class="bottom-link  categories-btn">Gifts</a>
-  <a href="#" class="bottom-link categories-btn">The Personalization Shop </a>
-  <a href="#" class="bottom-link categories-btn">Home Favorites</a>
-  <a href="#" class="bottom-link categories-btn">Fashion Find </a>
-  <a href="#" class="bottom-link categories-btn">Registry</a>
-</div>
-</div>
+                <div class="user-actions">
+                    <a href="#" class="btn btn-outline">Sign In</a>
+                    <a href="#" class="btn btn-primary">Join</a>
+                    <button class="btn btn-outline">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" >
+                              <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                          </svg>
+                       <span class="cart-count" *ngIf="cartItems > 0">{{ cartItems }}</span>
 
-<hr>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+

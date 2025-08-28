@@ -4,14 +4,14 @@
   border: 2px solid black;
   border-radius: 9999px;
   overflow: hidden;
-  width: 90%
+  width: 85%
 }
 
 .search-input {
-    padding: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
   border: none;
   outline: none;
-  width: 16rem;
+  width: 10rem;
   color: #374151;
 }
 
@@ -22,7 +22,7 @@
   padding: 0.5rem 1rem;
   cursor: pointer;
   display: flex;
-  margin-left: 550px;
+  margin-left: 794px;
   align-items: center;
   justify-content: center;
 }

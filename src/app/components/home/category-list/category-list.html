@@ -1,0 +1,15 @@
+<h2>Jump into your interests</h2>
+
+<div class="cards-container" id="cardsContainer">
+  @for (category of categories; track category) {
+    <a
+      [routerLink]="['/products']"
+      [queryParams]="{ categoryId: category._id }"
+      class="card-link"
+    >
+      <app-product-card [category]="category"></app-product-card>
+    </a>
+  } @empty {
+    <p>No categories available.</p>
+  }
+</div>

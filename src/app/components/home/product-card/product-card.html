@@ -1,0 +1,11 @@
+
+  <div class="category-card" (click)="onCategoryClick()">
+          <!-- <a [routerLink]="routerLink" [queryParams]="queryParams"> -->
+    <img [src]="category.image" alt="{{category.name}}">
+    <div class="card-text">
+      <h3>{{ category.name }}</h3>
+      <p>Explore {{ category.name }} items</p>
+    </div>
+  </div>
+
+

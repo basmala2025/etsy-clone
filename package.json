@@ -14,8 +14,12 @@
       {
         "files": "*.html",
         "options": {
+           "polyfills": [
+        "src/polyfills.ts"
+      ],
           "parser": "angular"
         }
+
       }
     ]
   },
